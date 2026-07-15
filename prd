@@ -1,0 +1,484 @@
+# Product Requirements Document (PRD)
+
+# K. Asvitha — Personal Portfolio Website
+
+---
+
+## Project Overview
+
+### Project Name
+
+**K. Asvitha Portfolio**
+
+### Type
+
+Single-Page Interactive Portfolio Website
+
+### Purpose
+
+Design and develop a premium, highly interactive portfolio that showcases K. Asvitha's technical skills, creative abilities, projects, hackathon experience, and personality through an immersive storytelling experience.
+
+This portfolio should not resemble a traditional developer portfolio. Instead, it should feel like an award-winning digital experience that balances professionalism with a sophisticated feminine aesthetic.
+
+The primary objective is to leave recruiters, hiring managers, founders, and collaborators with one lasting impression:
+
+> **"Damn... she's creative."**
+
+---
+
+# Vision
+
+Create a portfolio that communicates creativity before words do.
+
+Rather than presenting information as ordinary sections, the website should guide visitors through a carefully crafted visual journey where every interaction reveals another aspect of Asvitha's personality, skills, and work.
+
+The experience should combine elegant storytelling, cinematic animations, premium typography, and thoughtful interactions while remaining clean, modern, and highly professional.
+
+---
+
+# Target Audience
+
+* Recruiters
+* Hiring Managers
+* Startup Founders
+* Frontend Engineering Teams
+* Hackathon Judges
+* Open Source Communities
+* Freelance Clients
+* Fellow Developers
+
+---
+
+# Brand Identity
+
+### Name
+
+K. Asvitha
+
+### Role
+
+Frontend Developer
+
+### Tagline
+
+**Why be boring when you can be amazing.**
+
+### Personal Brand
+
+Creative frontend developer who combines technology, design, and storytelling to build engaging digital experiences.
+
+---
+
+# Design Direction
+
+The portfolio should combine inspiration from:
+
+* Apple
+* Awwwards-winning websites
+* Pinterest editorial layouts
+* Film photography
+* Luxury minimalism
+* Modern scrapbook aesthetics
+
+The overall look should feel elegant, artistic, and premium rather than overly playful or cartoonish.
+
+---
+
+# Design Principles
+
+* Minimal yet expressive
+* Professional with feminine elegance
+* Story-driven
+* Cinematic
+* Interactive
+* Highly polished
+* Smooth and immersive
+* Clean layouts with generous spacing
+* Rich micro-interactions
+* Modern visual hierarchy
+
+---
+
+# Color Palette
+
+### Background
+
+`#F7F4EE`
+
+### Secondary Surface
+
+`#ECE7DF`
+
+### Accent Pink
+
+`#F5C8D8`
+
+### Rose Gold
+
+`#D8A7B1`
+
+### Primary Text
+
+`#1A1A1A`
+
+### Secondary Text
+
+`#5F5A54`
+
+The interface should primarily use cream and neutral tones with subtle blush pink highlights.
+
+Avoid loud gradients, neon colors, or excessive saturation.
+
+---
+
+# Typography
+
+Use elegant modern typography with strong hierarchy.
+
+Large editorial headlines.
+
+Comfortable paragraph spacing.
+
+Generous whitespace throughout the website.
+
+Typography should feel luxurious and timeless.
+
+---
+
+# Technical Stack
+
+* React
+* Vite
+* Tailwind CSS
+* GSAP
+* ScrollTrigger
+* Lenis Smooth Scroll
+* Framer Motion (where appropriate)
+* Lucide Icons
+* React Icons
+
+---
+
+# Website Structure
+
+## 1. Film Roll Loader
+
+### Objective
+
+Create a memorable first impression before entering the website.
+
+### Experience
+
+A vintage film strip slowly rolls across the screen.
+
+Display the text:
+
+> Loading Creative Universe...
+
+After completion, transition seamlessly into the Hero section.
+
+---
+
+## 2. Hero Section
+
+### Purpose
+
+Immediately establish Asvitha's identity.
+
+### Content
+
+* Name
+* Role
+* Tagline
+* Primary CTA Buttons
+
+### Display
+
+**K. ASVITHA**
+
+Frontend Developer
+
+**Why be boring when you can be amazing.**
+
+### Decorative Elements
+
+Include subtle floating objects such as:
+
+* Bows
+* Flowers
+* Coffee cup
+* Laptop
+* Notebook
+* Polaroids
+* Sparkles
+
+Animations should respond gently to mouse movement.
+
+Buttons:
+
+* View Projects
+* GitHub
+* Resume
+* Contact
+
+---
+
+## 3. Once Upon A Code
+
+Replace the traditional "About Me" section with a storytelling timeline.
+
+### Content
+
+* Second Year CSE student at Anurag University
+* Passion for frontend development
+* Love for combining creativity with technology
+* Enjoy building engaging interfaces
+* Continuous learner through hackathons and personal projects
+* Belief that software should not only work but also create memorable experiences
+
+Present this information through an animated vertical timeline.
+
+---
+
+## 4. Skills Galaxy
+
+Avoid traditional progress bars.
+
+Display skills as floating orbital elements surrounding a central core.
+
+### Skills
+
+* HTML
+* CSS
+* JavaScript
+* React
+* Tailwind CSS
+* Python
+* Java
+* Git
+* GitHub
+* OpenCV
+* MediaPipe
+* Canva
+* Figma
+* VS Code
+* AI Prompting
+
+Hovering over a skill should expand it with a smooth animation.
+
+---
+
+## 5. Featured Projects
+
+Present projects as premium interactive showcase cards.
+
+Each project should include:
+
+* Cover Image
+* Description
+* Technology Stack
+* GitHub Link
+* Live Demo
+* Hover Animation
+
+### Featured Projects
+
+#### BlossomBoard
+
+Mood-based productivity application.
+
+Built around the philosophy that productivity should feel engaging rather than clinical.
+
+Allows users to switch between:
+
+* Cute Theme
+* Professional Theme
+
+---
+
+#### Barbie Dreamhouse Photobooth
+
+Interactive scrapbook-inspired photobooth.
+
+Features:
+
+* Film strips
+* Vintage aesthetic
+* Cute stickers
+* Interactive UI
+
+---
+
+#### Air Canvas
+
+Hand gesture drawing application.
+
+Built using:
+
+* OpenCV
+* MediaPipe
+
+---
+
+#### Wedding Invitation Website
+
+Elegant digital wedding invitation experience with smooth animations and premium design.
+
+---
+
+## 6. Hackathon Journey
+
+Present hackathons as an animated timeline rather than simple cards.
+
+Include:
+
+* NextWave Hackathon
+* WinnovX
+* TechHack Intercollege Hackathon
+
+Focus on participation, learning, teamwork, and growth rather than competition results.
+
+---
+
+## 7. Experience
+
+Display professional experience using elegant vertical cards.
+
+### Experience
+
+* Tejas Expo Volunteer
+* Home Tutor
+
+Highlight communication, responsibility, teamwork, and leadership.
+
+---
+
+## 8. Creative Corner
+
+Showcase creative work beyond coding.
+
+Possible categories include:
+
+* UI Design Explorations
+* Frontend Experiments
+* Video Editing
+* Creative Concepts
+* Personal Design Work
+
+Use an interactive gallery layout with subtle hover effects.
+
+---
+
+## 9. Resin Business
+
+Dedicated section introducing Asvitha's creative business.
+
+Present products in elegant showcase cards.
+
+Include:
+
+* Product Gallery
+* Soft lighting effects
+* Instagram CTA
+* Premium presentation
+
+This section should reinforce creativity and entrepreneurship.
+
+---
+
+## 10. Contact
+
+Title:
+
+**Let's Build Something Amazing Together**
+
+Include:
+
+* Contact Form
+* GitHub
+* LinkedIn
+* Email
+* Resume Download
+
+Footer Text:
+
+> Made with curiosity, creativity and coffee.
+
+---
+
+# Animation Guidelines
+
+Animations should enhance storytelling rather than distract.
+
+Use:
+
+* GSAP ScrollTrigger
+* Parallax effects
+* Text reveal animations
+* Layer transitions
+* Mask reveals
+* Smooth page transitions
+* Magnetic buttons
+* Hover transformations
+* Scroll-linked storytelling
+
+Avoid repetitive fade-in animations.
+
+---
+
+# Responsive Design
+
+The website must be fully responsive.
+
+Support:
+
+* Desktop
+* Tablet
+* Mobile
+
+Touch interactions should feel as polished as desktop interactions.
+
+---
+
+# Performance Requirements
+
+* Fast initial load
+* Optimized images
+* Lazy loading
+* Smooth animations at 60 FPS
+* Minimal layout shifts
+* Efficient rendering
+
+---
+
+# Accessibility
+
+* Semantic HTML
+* Keyboard navigation
+* Proper heading hierarchy
+* Alt text for images
+* Accessible buttons
+* Sufficient color contrast
+
+---
+
+# User Experience Goals
+
+Visitors should immediately understand that this portfolio belongs to someone who is creative, detail-oriented, and passionate about building beautiful digital experiences.
+
+The journey should feel memorable, immersive, and enjoyable while remaining professional enough for recruiters and technical interviewers.
+
+---
+
+# Success Criteria
+
+The finished portfolio should:
+
+* Feel like an award-winning storytelling website.
+* Showcase both technical and creative abilities.
+* Present projects through immersive interactions.
+* Demonstrate strong frontend development skills.
+* Reflect a unique personal brand.
+* Leave visitors with one clear thought:
+
+> **"Damn... she's creative."**
